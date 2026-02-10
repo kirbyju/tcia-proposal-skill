@@ -1,9 +1,9 @@
-# TCIA Proposal Assistant Skill
-
-## Metadata
+---
 name: TCIA Dataset Proposal Assistant
 description: Helps researchers prepare and validate proposals for new datasets or analysis results for The Cancer Imaging Archive (TCIA).
-dependencies: pypdf, fpdf2, requests
+---
+
+# TCIA Proposal Assistant Skill
 
 ## Overview
 This Skill assists researchers in submitting proposals to The Cancer Imaging Archive (TCIA). It guides users through the necessary questions for either a "New Collection" or an "Analysis Result" proposal, provides consultative advice based on TCIA Advisory Group criteria, validates inputs against TCIA standards, and generates a horizontal TSV spreadsheet and a customized Data Submission Agreement (DSA) PDF.
